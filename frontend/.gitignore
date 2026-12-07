@@ -1,0 +1,29 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nuxt-hc-validation
+.output-hc-validation
+.output-before-hc-*
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+__pycache__
+*.pyc
+
+# Local env files
+.env
+.env.*
+!.env.example

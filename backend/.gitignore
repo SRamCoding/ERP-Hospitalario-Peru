@@ -1,0 +1,51 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Variables de entorno — NUNCA subir
+.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Logs
+*.log
+logs/
+
+# Fallback de auditoria y estado de Celery beat (datos de runtime, no codigo)
+var/
+/tmp/hc-*
+celerybeat-schedule*
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node (frontend)
+node_modules/
+.nuxt/
+.output/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+blade.and build navasof,

@@ -1,0 +1,5 @@
+/* Tablas de campos más legibles */
+.md-typeset table:not([class]) { font-size: .72rem; }
+.md-typeset table:not([class]) th { white-space: nowrap; }
+/* Diagramas centrados */
+.md-typeset .mermaid { text-align: center; }

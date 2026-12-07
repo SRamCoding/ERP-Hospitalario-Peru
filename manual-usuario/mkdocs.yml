@@ -1,0 +1,327 @@
+site_name: ERP Hospitalario — Manual de usuario
+site_description: Manuales de usuario del ERP Hospitalario (Admin Central, Portal Hospital y SIGARH)
+site_author: Sebastián Ramírez
+repo_url: https://github.com/SRamCoding/ERP_HOSPITALARIO
+repo_name: SRamCoding/ERP_HOSPITALARIO
+edit_uri: edit/main/manual-usuario/docs/
+docs_dir: docs
+copyright: ERP Hospitalario · Manual de usuario
+
+theme:
+  name: material
+  language: es
+  icon:
+    logo: material/hospital-box
+    repo: fontawesome/brands/github
+  favicon: assets/favicon.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: blue
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Cambiar a modo oscuro
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: blue
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Cambiar a modo claro
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - navigation.path
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.tabs.link
+    - content.code.copy
+
+nav:
+- Inicio: index.md
+- Primeros pasos:
+  - primeros-pasos/index.md
+  - primeros-pasos/acceso-al-sistema.md
+  - primeros-pasos/interfaz.md
+  - primeros-pasos/escritorio.md
+  - primeros-pasos/perfil-y-ajustes.md
+  - primeros-pasos/permisos-y-modulos.md
+- Portal Hospital:
+  - hospital/index.md
+  - Admisión:
+    - hospital/admision/index.md
+    - hospital/admision/citados.md
+    - hospital/admision/pacientes.md
+    - hospital/admision/altas.md
+    - hospital/admision/agendamiento.md
+    - hospital/admision/anuncios.md
+    - hospital/admision/programacion-medica.md
+    - hospital/admision/lista-espera.md
+    - hospital/admision/mensajito.md
+  - Hospitalizacion:
+    - hospital/hospitalizacion/index.md
+    - hospital/hospitalizacion/hospitalizaciones.md
+    - hospital/hospitalizacion/panel-camas.md
+    - hospital/hospitalizacion/seguimiento-paciente.md
+    - hospital/hospitalizacion/censo-diario.md
+    - hospital/hospitalizacion/interconsultas.md
+    - hospital/hospitalizacion/consentimientos.md
+  - Consulta Externa:
+    - hospital/consulta-externa/index.md
+    - hospital/consulta-externa/citas-por-confirmar.md
+    - hospital/consulta-externa/registro-de-triaje.md
+    - hospital/consulta-externa/registro-de-atenciones.md
+    - hospital/consulta-externa/atencion-medica.md
+    - hospital/consulta-externa/ordenes-clinicas.md
+    - hospital/consulta-externa/ficha-covid.md
+    - hospital/consulta-externa/calendario-medico.md
+    - hospital/consulta-externa/bandeja-electronica.md
+  - Emergencia:
+    - hospital/emergencia/index.md
+    - hospital/emergencia/admision-de-emergencia.md
+    - hospital/emergencia/atenciones.md
+    - hospital/emergencia/observacion-hospitalizacion.md
+    - hospital/emergencia/interconsultas.md
+    - hospital/emergencia/referencias.md
+  - Referencias:
+    - hospital/referencias/index.md
+    - hospital/referencias/referencias.md
+  - Laboratorio:
+    - hospital/laboratorio/index.md
+    - hospital/laboratorio/ordenes-de-laboratorio.md
+    - hospital/laboratorio/movimientos.md
+    - hospital/laboratorio/cupos.md
+    - hospital/laboratorio/ficha-covid.md
+  - Imagenes:
+    - hospital/imagenes/index.md
+    - hospital/imagenes/atenciones.md
+    - hospital/imagenes/tickets.md
+    - hospital/imagenes/hospitalizados.md
+    - hospital/imagenes/reimpresiones.md
+  - Farmacia:
+    - hospital/farmacia/index.md
+    - hospital/farmacia/recetas.md
+    - hospital/farmacia/movimientos-almacen-farmacia.md
+    - hospital/farmacia/venta-farmacia.md
+    - hospital/farmacia/farmacotecnia.md
+    - hospital/farmacia/medicamentos-ici-idi-kardex.md
+    - hospital/farmacia/saldos-existencias.md
+  - Caja:
+    - hospital/caja/index.md
+    - hospital/caja/mi-caja.md
+    - hospital/caja/cuentas.md
+    - hospital/caja/cobro-por-paciente.md
+    - hospital/caja/comprobantes-pago.md
+  - Archivo Clinico:
+    - hospital/archivo-clinico/index.md
+    - hospital/archivo-clinico/hc-electronica.md
+    - hospital/archivo-clinico/historias-clinicas.md
+    - hospital/archivo-clinico/movimientos-hc.md
+    - hospital/archivo-clinico/personal-archivo.md
+  - SIS:
+    - hospital/sis/index.md
+    - hospital/sis/formato-fua.md
+    - hospital/sis/afiliaciones-sis.md
+  - HIS:
+    - hospital/his/index.md
+    - hospital/his/registro-microred.md
+    - hospital/his/formato-his.md
+  - Informes:
+    - hospital/informes/index.md
+    - hospital/informes/reporte-medico.md
+    - hospital/informes/reportes-hospitalizacion.md
+    - hospital/informes/gestion-cupos.md
+    - hospital/informes/gestion-tickets.md
+    - hospital/informes/visor-colas.md
+    - hospital/informes/externos.md
+  - TeleSalud:
+    - hospital/telesalud/index.md
+    - hospital/telesalud/resumen-teleconsultas.md
+    - hospital/telesalud/guia-rapida-minsa.md
+    - hospital/telesalud/formulario-solicitud.md
+    - hospital/telesalud/monitor.md
+    - hospital/telesalud/medicos.md
+  - Servicio Social: hospital/servicio-social/index.md
+  - Fact - Config:
+    - hospital/fact-config/index.md
+    - hospital/fact-config/catalogo-bienes-insumos.md
+    - hospital/fact-config/catalogo-servicios.md
+  - Seguridad: hospital/seguridad/index.md
+  - General:
+    - hospital/general/index.md
+    - hospital/general/servicios.md
+    - hospital/general/diagnosticos.md
+    - hospital/general/paquetes.md
+  - Epidemiologia:
+    - hospital/epidemiologia/index.md
+    - hospital/epidemiologia/ficha-covid.md
+    - hospital/epidemiologia/ficha-cancer.md
+    - hospital/epidemiologia/ficha-diabetes.md
+    - hospital/epidemiologia/ficha-dengue.md
+    - hospital/epidemiologia/ficha-leptospirosis.md
+  - Procedimientos:
+    - hospital/procedimientos/index.md
+    - hospital/procedimientos/atenciones.md
+    - hospital/procedimientos/asignaciones.md
+  - Auditoria:
+    - hospital/auditoria/index.md
+    - hospital/auditoria/auditoria.md
+    - hospital/auditoria/auditoria-general.md
+  - Hemodialisis:
+    - hospital/hemodialisis/index.md
+    - hospital/hemodialisis/hemodialis.md
+    - hospital/hemodialisis/sesiones.md
+  - Banco de Sangre:
+    - hospital/banco-sangre/index.md
+    - hospital/banco-sangre/solicitud-transfusional.md
+    - hospital/banco-sangre/movimientos.md
+  - Salud Ambiental: hospital/salud-ambiental/index.md
+  - Medicina Fisica:
+    - hospital/medicina-fisica/index.md
+    - hospital/medicina-fisica/sesiones-m-fisica.md
+    - hospital/medicina-fisica/programas.md
+    - hospital/medicina-fisica/tablero-control.md
+    - hospital/medicina-fisica/tecnologo-por-programa.md
+    - hospital/medicina-fisica/reprogramaciones-bloque.md
+    - hospital/medicina-fisica/bloqueo-programacion.md
+  - Firma Electronica:
+    - hospital/firma-electronica/index.md
+    - hospital/firma-electronica/bandeja.md
+- SIGARH:
+  - sigarh/index.md
+  - sigarh/escritorio.md
+  - Recursos Humanos:
+    - sigarh/recursos-humanos/index.md
+    - sigarh/recursos-humanos/empleados.md
+    - sigarh/recursos-humanos/especialidades.md
+    - sigarh/recursos-humanos/dias-feriados.md
+    - sigarh/recursos-humanos/registro-de-asistencia.md
+    - sigarh/recursos-humanos/tolerancias.md
+    - sigarh/recursos-humanos/motivos-de-justificacion.md
+    - sigarh/recursos-humanos/justificaciones-e-inasistencias.md
+  - Movimientos:
+    - sigarh/movimientos/index.md
+    - sigarh/movimientos/justificacion-y-vacaciones.md
+    - sigarh/movimientos/tramitar-licencia.md
+    - sigarh/movimientos/estado-licencia.md
+    - sigarh/movimientos/cambio-de-turno.md
+    - sigarh/movimientos/papeletas.md
+  - Roles de Turno:
+    - sigarh/roles-de-turno/index.md
+    - sigarh/roles-de-turno/creacion-de-roles.md
+    - sigarh/roles-de-turno/bandeja-de-roles.md
+    - sigarh/roles-de-turno/solicitudes-de-modificacion.md
+    - sigarh/roles-de-turno/roles-aprobados.md
+  - Infraestructura:
+    - sigarh/infraestructura/index.md
+    - sigarh/infraestructura/catalogos.md
+    - sigarh/infraestructura/consultorios.md
+  - Infraestructura Hospitalaria:
+    - sigarh/infraestructura-hospitalaria/index.md
+    - sigarh/infraestructura-hospitalaria/pisos.md
+    - sigarh/infraestructura-hospitalaria/salas.md
+    - sigarh/infraestructura-hospitalaria/camas.md
+  - Config. Farmacia:
+    - sigarh/config-farmacia/index.md
+    - sigarh/config-farmacia/almacenes-farmacias.md
+    - sigarh/config-farmacia/medicamentos-e-insumos.md
+  - Config. Financiera:
+    - sigarh/config-financiera/index.md
+    - sigarh/config-financiera/seguros.md
+    - sigarh/config-financiera/cajas.md
+    - sigarh/config-financiera/tarifario.md
+  - Examenes de Laboratorio: sigarh/laboratorio/index.md
+  - Examenes de Imagenologia: sigarh/imagenologia/index.md
+  - Nutricion:
+    - sigarh/nutricion/index.md
+    - sigarh/nutricion/registro-de-raciones.md
+    - sigarh/nutricion/generar-reportes.md
+    - sigarh/nutricion/entrega-de-raciones.md
+    - sigarh/nutricion/cambios-de-turno.md
+  - General:
+    - sigarh/general/index.md
+    - sigarh/general/diagnosticos-cie10.md
+    - sigarh/general/paquetes.md
+    - sigarh/general/tiempos-procedimientos.md
+  - Mantenimiento:
+    - sigarh/mantenimiento/index.md
+    - sigarh/mantenimiento/usuarios.md
+    - sigarh/mantenimiento/departamentos.md
+    - sigarh/mantenimiento/servicios.md
+    - sigarh/mantenimiento/dependencias.md
+    - sigarh/mantenimiento/tipos-de-trabajador.md
+    - sigarh/mantenimiento/tipos-de-guardia.md
+    - sigarh/mantenimiento/niveles-remunerativos.md
+    - sigarh/mantenimiento/horarios-de-guardia.md
+    - sigarh/mantenimiento/tipos-de-actividad.md
+    - sigarh/mantenimiento/actividades.md
+    - sigarh/mantenimiento/guardias-valorizadas.md
+    - sigarh/mantenimiento/roles-del-sistema.md
+    - sigarh/mantenimiento/perfiles-de-usuario.md
+    - sigarh/mantenimiento/profesiones.md
+    - sigarh/mantenimiento/grupos-ocupacionales.md
+- Admin Central:
+  - admin-central/index.md
+  - admin-central/escritorio.md
+  - admin-central/hospitales.md
+  - admin-central/administradores.md
+  - admin-central/usuarios-por-hospital.md
+  - admin-central/catalogo-modulos.md
+  - admin-central/dependencias-modulos.md
+  - admin-central/niveles-hospitalarios.md
+  - admin-central/reportes.md
+  - admin-central/auditoria.md
+  - admin-central/mi-perfil.md
+- Anexos:
+  - anexos/glosario.md
+
+
+extra_css:
+  - assets/extra.css
+
+plugins:
+  - search:
+      lang: es
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  links:
+    not_found: warn
+    anchors: warn
+    unrecognized_links: warn
